@@ -1,0 +1,12 @@
+[project]
+name = "image-compressor"
+version = "1.0.0"
+description = "Reduce image file size while preserving visual quality"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "pillow>=10.4.0",
+]
+
+[project.scripts]
+compress-image = "compress_image:main"
